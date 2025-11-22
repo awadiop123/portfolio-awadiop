@@ -1,0 +1,245 @@
+
+/* ===== Accueil===== */
+nav {
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    width: 100%;
+    margin-bottom: 5%;
+    color: black;
+    font-size: 22px;
+    
+
+}
+nav ul li a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    transition: color 0.3s;
+   
+}
+nav ul li a:hover{
+  color:  rgb(233, 14, 87);
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    margin-right: 30px;
+}
+
+li {
+    display: flex;
+    margin: 7px;
+   
+}
+
+.accueil {
+    height: 85vh;
+}
+
+.A-propos{
+  margin-top: 30px;
+ 
+}
+
+b {
+    color: rgb(233, 14, 87);
+}
+h1{
+  margin-left: 30px;
+}
+h3 {
+    margin-left: 80px;
+    align-items: center;
+    display: flex;
+    min-height: 70vh;
+    color: var(#e9ff99);
+    justify-content: space-between;
+}
+
+.milieu {
+    font-size: 40px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+
+}
+
+body {
+    background: rgb(247, 210, 216)
+}
+
+footer{
+  display: flex;
+  justify-content: space-between;
+}
+.propos1{
+  margin-left: 5%;
+  font-size: 25px;
+  margin-top: 35px;
+}
+img{
+  width: 150%;
+   margin-right: 30px;
+}
+.proposimg{
+  width: 20%;
+  height: 20%;
+  
+    margin-right: 55px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+/* ===== PROJECTS ===== */
+.project-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.project-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 280px;
+    transition: transform 0.3s;
+    
+}
+.projets{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 35px;
+}
+ /* ===== skills ===== */
+  
+
+  .skills-section {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+
+  .skills-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+  }
+
+  .skill {
+    margin-bottom: 15px;
+  }
+
+  .skill-name {
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+  }
+
+  .progress-container {
+    background-color: #e0e0e0;
+    border-radius: 20px;
+    overflow: hidden;
+  }
+
+  .progress {
+    height: 20px;
+     background-color:  rgb(233, 14, 87);
+    width: 0;
+    border-radius: 20px;
+    transition: width 1s ease-in-out;
+  }
+
+  /* Vous pouvez ajouter des couleurs différentes pour chaque compétence si désiré */
+  .skill-html .progress {
+   background-color:  rgb(233, 14, 87);
+  }
+
+  .skill-css .progress {
+     background-color:  rgb(233, 14, 87);
+  }
+
+  .skill-js .progress {
+    background-color:  rgb(233, 14, 87);
+  }
+
+  .skill-wordpress .progress {
+    background-color:  rgb(233, 14, 87);
+  }
+    .container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  /* Section pour le contact */
+  .contact-section {
+   margin-left: 6%;
+    background-color: white;
+    padding: 15px;
+    width: 50%;
+  }
+  
+  .contact-form {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    max-width: 400px;
+    width: 100%;
+    margin-right: 6%;
+  }
+
+  h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+  }
+
+  label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+  }
+
+  input[type="text"],
+  input[type="email"],
+  textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    resize: vertical;
+  }
+
+  button {
+    width: 50%;
+    padding: 12px;
+    background-color:  rgb(233, 14, 87);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background-color: black;
+  }
+  iframe{
+    width: 100%;
+    margin-top: 3%;
+  }
+  .AWA{
+    background-color:  rgb(233, 14, 87);
+  }
+
